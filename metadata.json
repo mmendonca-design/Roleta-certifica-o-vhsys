@@ -1,0 +1,5 @@
+{
+  "name": "Roleta de Usabilidade vhsys",
+  "description": "Uma roleta interativa com situações de usabilidade dos módulos Passageiro e Tripulante da vhsys.",
+  "requestFramePermissions": []
+}
